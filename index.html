@@ -1,580 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pawan Kunwar | Full-Stack Developer</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pawan Kunwar portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a software engineering graduate. It shows a profile, skills grouped by area, education with the degree certificate, the bachelor's thesis on AI and software security, a filterable list of completed courses with grades, and contact details. Steel-grey and black layout with a red accent and an animated circuit-board pattern behind the header, like a résumé or CV site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272c);--ink:light-dark(#0d0f11,#eef1f3);--mute:light-dark(#4a535c,#a6b0b9);--line:light-dark(#b9c2ca,#353c43);--red:#e8251a;--dark:light-dark(#0d0f11,#0b0d0f);--on-dark:#f2f4f6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}html{scroll-padding-top:64px;scroll-behavior:smooth}.scroll{overflow-x:auto}
+.lead{color:var(--mute);max-width:66ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">PK</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="theme-toggle" id="themeToggle">
-                <i class="fas fa-moon"></i>
-            </button>
-        </div>
-    </nav>
 
-    <section class="hero" id="home">
-    <div class="container">
-        <div class="hero-content">
-            <h4 class="hero-subtitle">Hi, I'm</h4>
-            <h1 class="hero-title">Pawan <span class="highlight">Kunwar</span></h1>
-            <h2 class="hero-role">Full-Stack Developer & ICT Student</h2>
-            <p class="hero-description">I build digital experiences that are fast, responsive, and user-friendly. Currently pursuing my Bachelor's degree in Finland.</p>
-            
-            <div class="hero-buttons">
-    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-    <a href="#projects" class="btn btn-secondary">View Projects</a>
-    <a href="Pawan_Kunwar_CV.pdf" class="btn btn-primary" target="_blank">
-        <i class="fas fa-download"></i> Download CV
-    </a>
-</div>
-            
-            <div class="hero-social">
-                <a href="https://gitlab.labranet.jamk.fi/dashboard/projects" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/pawan-kunwar-8abb98382?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://twitter.com/yourusername" target="_blank"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.instagram.com/pawankunwar0?utm_source=qr&igsh=ZmNmcm90M2w0NWtu" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.facebook.com/share/1BSPbBszWp/" target="_blank"><i class="fab fa-facebook"></i></a>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="image-placeholder">
-                <i class="fas fa-code"></i>
-            </div>
-        </div>
-    </div>
-</section>
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About <span class="highlight">Me</span></h2>
-                <p class="section-subtitle">Get to know me better</p>
-            </div>
-            
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I'm a passionate Full-Stack Developer currently pursuing my Bachelor's degree in ICT in Finland. With expertise in both frontend and backend technologies, I create complete web solutions that are both beautiful and functional.</p>
-                    <p>I'm skilled in HTML, CSS, JavaScript, React, Python, C++, and backend development. I enjoy solving complex problems, writing clean code, and building applications that make a difference.</p>
-                    
-                    <div class="about-info">
-                        <div class="info-item">
-                            <span class="info-label">Name:</span>
-                            <span class="info-value">Pawan Kunwar</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Email:</span>
-                            <span class="info-value">pawankunwar503@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Location:</span>
-                            <span class="info-value">Finland</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Education:</span>
-                            <span class="info-value">ICT Bachelor's Degree</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <div class="stat-number">2+</div>
-                        <div class="stat-label">Years Experience</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">15+</div>
-                        <div class="stat-label">Projects Completed</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">100%</div>
-                        <div class="stat-label">Client Satisfaction</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--dark);color:var(--on-dark)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
+nav b{font-family:"Inter Tight";font-size:18px;white-space:nowrap}
+nav .links{display:flex;gap:18px;margin-left:auto;font-size:15px;overflow-x:auto}
+nav .links a{text-decoration:none;opacity:.8;white-space:nowrap;padding:14px 0}nav .links a:hover{opacity:1;color:#fff}
+@media(max-width:700px){nav b{display:none}nav .links{margin:0}}
+</style>
+<nav><div class="wrap"><b>Pawan Kunwar</b><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#thesis">Thesis</a><a href="#courses">Courses</a><a href="#contact">Contact</a></div></div></nav>
 
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">My <span class="highlight">Skills</span></h2>
-                <p class="section-subtitle">Technologies I work with</p>
-            </div>
-            
-            <div class="skills-container">
-                <!-- Frontend Skills -->
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-palette"></i>
-                        Frontend Development
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="devicon-html5-plain colored"></i>
-                            <span>HTML</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-css3-plain colored"></i>
-                            <span>CSS</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-javascript-plain colored"></i>
-                            <span>JavaScript</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 88%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-react-original colored"></i>
-                            <span>React</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 85%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Backend Skills -->
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-server"></i>
-                        Backend Development
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="devicon-python-plain colored"></i>
-                            <span>Python</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-nodejs-plain colored"></i>
-                            <span>Node.js</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-mongodb-plain colored"></i>
-                            <span>MongoDB</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-mysql-plain colored"></i>
-                            <span>MySQL</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 82%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Programming Languages -->
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-code"></i>
-                        Programming Languages
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="devicon-cplusplus-plain colored"></i>
-                            <span>C++</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-java-plain colored"></i>
-                            <span>Java</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 75%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-typescript-plain colored"></i>
-                            <span>TypeScript</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 70%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Tools -->
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-tools"></i>
-                        Tools & Technologies
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="devicon-git-plain colored"></i>
-                            <span>Git</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-vscode-plain colored"></i>
-                            <span>VS Code</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-docker-plain colored"></i>
-                            <span>Docker</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 70%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <i class="devicon-linux-plain colored"></i>
-                            <span>Linux</span>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 80%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-<!-- Projects Section -->
-<section class="projects" id="projects">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">My <span class="highlight">Projects</span></h2>
-            <p class="section-subtitle">Some of my recent work</p>
-        </div>
-        
-        <div class="projects-filter">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="frontend">Frontend</button>
-            <button class="filter-btn" data-filter="backend">Backend</button>
-            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-        </div>
-        
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card" data-category="frontend">
-    <div class="project-image">
-        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=500&q=80" alt="Background Video Project">
-        <div class="project-overlay">
-            <a href="https://student.labranet.jamk.fi/~ag1921/web_development/exerc7/Background_video.html" class="project-link" target="_blank">
-                <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://github.com/pawan-kunwar-ict/portfolio" class="project-github" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
-        </div>
-    </div>
-    <div class="project-content">
-        <div class="project-tags">
-            <span class="project-tag">HTML</span>
-            <span class="project-tag">CSS</span>
-        </div>
-        <h3 class="project-title">Background Video Website</h3>
-        <p class="project-description">
-            A modern web page featuring a full-screen background video with responsive design and smooth layout. Created as part of web development coursework.
-        </p>
-        <div class="project-tech">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>Responsive Design</span>
-        </div>
-    </div>
-</div>
-            
-           <div class="project-card" data-category="frontend">
-    <div class="project-image">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80" alt="Layout Relative Project">
-        <div class="project-overlay">
-            <a href="https://student.labranet.jamk.fi/~ag1921/web_development/exerc6/layout_relative.html" class="project-link" target="_blank">
-                <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://github.com/pawan-kunwar-ict/portfolio" class="project-github" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
-        </div>
-    </div>
-    <div class="project-content">
-        <div class="project-tags">
-            <span class="project-tag">HTML</span>
-            <span class="project-tag">CSS</span>
-        </div>
-        <h3 class="project-title">Relative Layout Design</h3>
-        <p class="project-description">
-            A webpage demonstrating CSS relative positioning and layout techniques. Built as part of web development coursework to understand positioning and structure.
-        </p>
-        <div class="project-tech">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>Positioning</span>
-        </div>
-    </div>
-</div>
-            <!-- Project 3 -->
-            <div class="project-card" data-category="backend">
-                <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="API Dashboard">
-                    <div class="project-overlay">
-                        <a href="#" class="project-link" target="_blank">
-                            <i class="fas fa-external-link-alt"></i>
-                        </a>
-                        <a href="#" class="project-github">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-tags">
-                        <span class="project-tag">Python</span>
-                        <span class="project-tag">FastAPI</span>
-                    </div>
-                    <h3 class="project-title">REST API Dashboard</h3>
-                    <p class="project-description">
-                        A comprehensive API dashboard with authentication, rate limiting, and analytics. Built with FastAPI and PostgreSQL.
-                    </p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>PostgreSQL</span>
-                        <span>Docker</span>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Project 4 -->
-            <div class="project-card" data-category="fullstack">
-                <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Weather App">
-                    <div class="project-overlay">
-                        <a href="#" class="project-link" target="_blank">
-                            <i class="fas fa-external-link-alt"></i>
-                        </a>
-                        <a href="#" class="project-github">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-tags">
-                        <span class="project-tag">JavaScript</span>
-                        <span class="project-tag">API</span>
-                    </div>
-                    <h3 class="project-title">Weather Forecast App</h3>
-                    <p class="project-description">
-                        A real-time weather application with location detection, 7-day forecasts, and interactive weather maps using OpenWeather API.
-                    </p>
-                    <div class="project-tech">
-                        <span>JavaScript</span>
-                        <span>OpenWeather API</span>
-                        <span>Chart.js</span>
-                        <span>LocalStorage</span>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Project 5 -->
-            <div class="project-card" data-category="frontend">
-                <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Portfolio Website">
-                    <div class="project-overlay">
-                        <a href="#" class="project-link" target="_blank">
-                            <i class="fas fa-external-link-alt"></i>
-                        </a>
-                        <a href="#" class="project-github">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-tags">
-                        <span class="project-tag">HTML/CSS</span>
-                        <span class="project-tag">JavaScript</span>
-                    </div>
-                    <h3 class="project-title">Portfolio Website</h3>
-                    <p class="project-description">
-                        A responsive portfolio website with dark/light theme toggle, animated elements, and fully functional contact form.
-                    </p>
-                    <div class="project-tech">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JavaScript</span>
-                        <span>GSAP</span>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Project 6 -->
-            <div class="project-card" data-category="backend">
-                <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Chat Application">
-                    <div class="project-overlay">
-                        <a href="#" class="project-link" target="_blank">
-                            <i class="fas fa-external-link-alt"></i>
-                        </a>
-                        <a href="#" class="project-github">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-tags">
-                        <span class="project-tag">Socket.io</span>
-                        <span class="project-tag">Node.js</span>
-                    </div>
-                    <h3 class="project-title">Real-time Chat App</h3>
-                    <p class="project-description">
-                        A real-time chat application with multiple rooms, file sharing, and user presence indicators using WebSockets.
-                    </p>
-                    <div class="project-tech">
-                        <span>Node.js</span>
-                        <span>Socket.io</span>
-                        <span>Express</span>
-                        <span>Redis</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="projects-cta">
-            <a href="https://gitlab.labranet.jamk.fi/dashboard/projects" target="_blank" class="btn btn-primary">
-                <i class="fab fa-github"></i> View More on GitHub
-            </a>
-        </div>
-    </div>
-</section>
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
-                <p class="section-subtitle">Let's work together</p>
-            </div>
-            
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <h3>Email</h3>
-                        <p>pawankunwar503@gmail.com</p>
-                        <a href="mailto:pawankunwar503@gmail.com">Send Message</a>
-                    </div>
-                    
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <h3>Phone</h3>
-                        <p>+358 417406549</p>
-                        <a href="tel:+358 417406549">Call Now</a>
-                    </div>
-                    
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <h3>Location</h3>
-                        <p>Helsinki</p>
-                        <a href="https://maps.google.com" target="_blank">View on Map</a>
-                    </div>
-                </div>
-                
-                <div class="contact-form">
-                    <h3>Send me a message</h3>
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" placeholder="pawankunwar" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="pawankunwar503@gmail.com" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="Your Message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+<style>
+.hero{background:var(--panel);padding:56px 0 64px;position:relative;overflow:hidden;isolation:isolate}
+.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;-webkit-mask-image:linear-gradient(100deg,transparent 22%,#000 62%);mask-image:linear-gradient(100deg,transparent 22%,#000 62%)}
+.hero svg.bg path{fill:none;stroke:light-dark(#9aa5af,#3c454d);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hero svg.bg circle{fill:var(--panel);stroke:light-dark(#9aa5af,#3c454d);stroke-width:2}
+.hero svg.bg circle.on{fill:var(--red);stroke:none;animation:pulse 2.6s ease-in-out infinite}
+.hero svg.bg path.on{stroke:var(--red);stroke-dasharray:6 240;animation:run 4s linear infinite}
+@keyframes pulse{50%{opacity:.25}}@keyframes run{to{stroke-dashoffset:-246}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:stretch}
+.hero h1{font-size:clamp(40px,6.5vw,72px);letter-spacing:-.02em}
+.me{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.me img{width:clamp(104px,12vw,140px);height:clamp(104px,12vw,140px);border-radius:50%;object-fit:cover;border:4px solid var(--bg);box-shadow:0 0 0 3px var(--red),0 10px 24px rgba(0,0,0,.2);flex:none}
+.hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:500;margin:14px 0 18px}
+.hero p{max-width:58ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.readout{background:var(--dark);color:var(--on-dark);border-radius:10px;padding:28px;display:grid;gap:18px;align-content:center}
+.readout .big{font-family:"Inter Tight";font-size:clamp(64px,9vw,104px);line-height:.95}
+.readout .big small{font-size:.35em;opacity:.6}
+.readout .lab{font-size:14px;opacity:.75}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid #2e353b;padding-top:18px}
+.strip div{font-family:"Inter Tight";font-size:28px}.strip span{display:block;font-family:Inter;font-size:13px;opacity:.7}
+.bar{height:8px;background:#2e353b;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;width:94.4%;background:var(--red)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero"><svg class="bg" id="bg" aria-hidden="true"></svg><div class="wrap">
+  <div>
+    <div class="me"><img src="photo.jpg" alt="Portrait of Pawan Kunwar" width="400" height="400"><h1>Pawan Kunwar</h1></div>
+    <div class="role">Bachelor of Engineering, Information and Communication Technology</div>
+    <p>Software developer with a focus on secure applications. I build web, backend and mobile software, test it for security weaknesses, and research how AI coding tools change the risks developers face.</p>
+    <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#thesis">Read my thesis</a><a class="btn" href="#education">See my degree</a></div>
+  </div>
+  <div class="readout" aria-label="Study results">
+    <div><div class="lab">Weighted grade average, scale 1–5</div><div class="big">4.72<small> / 5</small></div></div>
+    <div class="bar"><i></i></div>
+    <div class="strip"><div>247<span>credits (ECTS)</span></div><div>4<span>thesis grade</span></div><div>2026<span>graduated, Jamk</span></div></div>
+  </div>
+</div></header>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <h2>Pawan Kunwar</h2>
-                    <p>Full-Stack Developer & ICT Student</p>
-                    <div class="footer-social">
-                        <a href="https://gitlab.labranet.jamk.fi/" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/pawan-kunwar-8abb98382/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://twitter.com/yourusername" target="_blank"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/pawankunwar0/" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.facebook.com/pawankunwar.pawankunwar.18" target="_blank"><i class="fab fa-facebook"></i></a>
-                    </div>
-                </div>
-                
-                <div class="footer-links">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#skills">Skills</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-newsletter">
-                    <h3>Stay Updated</h3>
-                    <p>Subscribe to my newsletter for tech insights</p>
-                    <div class="newsletter-form">
-                        <input type="email" placeholder="Your Email">
-                        <button type="submit">Subscribe</button>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; <span id="currentYear"></span> Pawan Kunwar. All rights reserved.</p>
-                <p>Built with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
-            </div>
-        </div>
-    </footer>
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.facts{display:grid;gap:0;border-top:2px solid var(--ink)}
+.facts div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="about"><div class="wrap">
+  <div>
+    <h2>About me</h2>
+    <p>I studied Information and Communication Technology at Jamk University of Applied Sciences in Jyväskylä, Finland, in an English-taught programme, and graduated in December 2026 with a weighted average of 4.72 out of 5.</p>
+    <p>My studies combined software development, IT operations and cyber security. I specialised in mobile application development and advanced programming, and finished with a bachelor's thesis on the security risks of AI-assisted software development.</p>
+    <p>Before my studies I worked for three years as an IT Support Executive at Bahar Media in Kathmandu, maintaining IT infrastructure, supporting users and helping with a server migration and cybersecurity improvements. That work was recognised as my 30-credit practical training. I enjoy turning ideas into working, well-tested software and learning new technologies quickly.</p>
+  </div>
+  <div class="facts">
+    <div><span>Degree</span>Bachelor of Engineering (Insinööri AMK)</div>
+    <div><span>Programme</span>Information and Communication Technology</div>
+    <div><span>University</span>Jamk University of Applied Sciences</div>
+    <div><span>Studies</span>Aug 2024 – Dec 2026</div>
+    <div><span>Specialisation</span>Mobile development, advanced programming, security</div>
+    <div><span>Experience</span>IT Support Executive, Bahar Media Pvt. Ltd., Kathmandu (2021–2024)</div>
+    <div><span>Languages</span>Nepali (native), English (C1), Finnish (B2)</div>
+    <div><span>Based in</span>Helsinki, Finland</div>
+  </div>
+</div></section>
 
-    <script src="script.js"></script>
+<style>
+.skills{background:var(--panel)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.sk{background:var(--bg);border-radius:10px;padding:22px}
+.sk h3{font-size:20px;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{font-size:14px;padding:5px 11px;border-radius:999px;border:1px solid var(--line)}
+.sk.hot{background:var(--dark);color:var(--on-dark)}.sk.hot li{border-color:#3a4249}
+</style>
+<section id="skills" class="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sgrid" id="sgrid"></div>
+</div></section>
+
+<style>
+.edu .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.cert{margin:0;background:#fff;border-radius:10px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.18);border:1px solid var(--line)}
+.cert img{display:block;width:100%;height:auto}
+.cert figcaption{color:#4a535c;font-size:13px;margin-top:10px}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.big3 div{border-top:3px solid var(--red);padding-top:10px;font-family:"Inter Tight";font-size:34px;line-height:1}
+.big3 span{display:block;font-family:Inter;font-size:14px;color:var(--mute);margin-top:6px}
+@media(max-width:820px){.edu .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education" class="edu"><div class="wrap">
+  <div>
+    <h2>Education</h2>
+    <h3 style="font-size:24px">Bachelor of Engineering, Information and Communication Technology</h3>
+    <p class="lead">Jamk University of Applied Sciences, Jyväskylä · August 2024 – December 2026 · taught in English</p>
+    <div class="big3"><div>247<span>credits completed (240 required)</span></div><div>4.72<span>weighted average of 5</span></div><div>B–A<span>typical ECTS grades</span></div></div>
+    <p>The degree is a first-cycle higher education degree on level 6 of the European Qualifications Framework. Studies covered software development, IT operations and infrastructure, cyber security, mathematics and physics, project work with companies, and a 30-credit practical training period.</p>
+    <p class="lead" style="font-size:15px">The certificate is electronically signed. The original signed PDF is available on request and can be verified at jamk.fi/verification.</p>
+  </div>
+  <figure class="cert"><img src="cert.jpg" alt="Degree certificate from Jamk University of Applied Sciences: Pawan Kunwar has completed the Bachelor's Degree Programme in Information and Communications Technology and is entitled to use the title Bachelor of Engineering. Jyväskylä 16.12.2026." width="910" height="1042"><figcaption>Degree certificate, 16 December 2026. Personal identity code removed.</figcaption></figure>
+</div></section>
+
+<style>
+.thesis{background:var(--dark);color:var(--on-dark)}
+.thesis .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px}
+.thesis h3{font-size:clamp(24px,3vw,32px);margin:0 0 16px}
+.thesis p{opacity:.88}
+.thesis .lab{color:var(--red);font-weight:600;font-size:15px;margin-bottom:10px}
+.risks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.risks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:12px 14px;background:#1b1f23;border-radius:8px}
+.risks li b{color:var(--red);font-family:"Inter Tight"}
+.thesis .btn{border-color:#f2f4f6;color:#f2f4f6;margin-top:8px}
+@media(max-width:820px){.thesis .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="thesis" class="thesis"><div class="wrap">
+  <div>
+    <div class="lab">Bachelor's thesis · grade 4 of 5 · December 2026</div>
+    <h3>Security Risks of AI-Assisted Software Development: A Systematic Literature Review and Developer Perspectives</h3>
+    <p>AI coding assistants are now part of everyday development, but the code they produce often contains security weaknesses, and the tools bring new risks of their own. Together with Mahendra Pahadi, I studied which risks research has found and how working developers actually deal with them.</p>
+    <p>We screened 678 records from IEEE Xplore, the ACM Digital Library and ScienceDirect and analysed 20 high-quality studies, then interviewed eight developers who use AI coding tools and analysed the interviews thematically. We found a clear gap: research documents a wide range of risks, while developers mostly meet classic vulnerabilities and rely on ordinary code review and testing.</p>
+    <p>The thesis recommends a layered approach: security-aware prompting, automated checks, dependency verification, human review, clearer organisational policies and targeted training.</p>
+    <a class="btn" href="https://urn.fi/URN:NBN:fi:amk-2026121040842">Read the thesis in Theseus</a>
+  </div>
+  <div>
+    <div class="lab">Six risk categories identified</div>
+    <ol class="risks" id="risks"></ol>
+  </div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);border-bottom:2px solid var(--ink);padding:10px 8px}
+td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.g,th.g,td.c,th.c{text-align:right;white-space:nowrap}
+.gr{display:inline-block;min-width:30px;text-align:center;border-radius:4px;padding:1px 6px;font-weight:600}
+.gr.g5{background:var(--red);color:#fff}.gr.g4{background:var(--ink);color:var(--bg)}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+@media(max-width:600px){table{font-size:14px}td.g,td.c{text-align:start}}
+</style>
+<section id="courses"><div class="wrap">
+  <h2>Courses</h2>
+  <p class="lead">Everything I completed for the degree, grouped by area. Grades are on the Finnish 1–5 scale (5 = excellent); P means pass.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter courses by area"></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Course</th><th>Area</th><th class="c">Credits</th><th class="g">Grade</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <p class="note" id="sum"></p>
+</div></section>
+
+<style>
+.contact{background:var(--panel)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.clist{display:grid;gap:12px}
+.clist a,.clist div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--bg);border-radius:8px;padding:16px 18px;text-decoration:none}
+.clist span{color:var(--mute)}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--dark);color:var(--on-dark);padding:22px 0;font-size:14px}
+</style>
+<section id="contact" class="contact"><div class="wrap">
+  <div>
+    <h2>Let's work together</h2>
+    <p class="lead">I'm looking for software development and IT security roles in Finland. Get in touch for a CV, the signed degree certificate or references.</p>
+  </div>
+  <div class="clist" id="clist"></div>
+</div></section>
+<footer><div class="wrap">Pawan Kunwar · Bachelor of Engineering (ICT) · Helsinki, Finland</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const bg=document.getElementById('bg');
+function circuit(){
+ const W=bg.clientWidth,H=bg.clientHeight,S=28;if(!W||!H)return;
+ let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ const cols=Math.ceil(W/S),rows=Math.ceil(H/S),used=new Set();let out='',dots='',n=0;
+ for(let k=0;k<Math.round(cols*rows/14);k++){
+  let x=Math.floor(rnd()*cols),y=Math.floor(rnd()*rows);if(used.has(x+','+y))continue;
+  const pts=[[x,y]];used.add(x+','+y);let dx=rnd()<.5?1:-1,dy=0;
+  for(let s=0;s<4+rnd()*10;s++){
+   if(rnd()<.3){if(dy){dx=rnd()<.5?1:-1;dy=0}else{dy=rnd()<.5?1:-1;dx=rnd()<.5?dx:0}}
+   const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>cols||ny>rows||used.has(nx+','+ny))break;
+   x=nx;y=ny;used.add(x+','+y);pts.push([x,y]);
+  }
+  if(pts.length<3)continue;
+  const d='M'+pts.map(p=>p[0]*S+','+p[1]*S).join('L'),hot=rnd()<.18;n++;
+  out+=`<path d="${d}"/>`+(hot?`<path class="on" d="${d}" style="animation-delay:-${(rnd()*4).toFixed(1)}s"/>`:'');
+  const [ax,ay]=pts[0],[bx,by]=pts[pts.length-1];
+  dots+=`<circle cx="${ax*S}" cy="${ay*S}" r="4"/><circle${hot?' class="on"':''} cx="${bx*S}" cy="${by*S}" r="${hot?5:4}"/>`;
+ }
+ bg.setAttribute('viewBox',`0 0 ${W} ${H}`);bg.innerHTML=out+dots;
+}
+let bw=0;const bgro=new ResizeObserver(()=>{if(bg.clientWidth!==bw){bw=bg.clientWidth;circuit()}});bgro.observe(bg);
+
+const skills=[
+ {t:'Software development',hot:1,l:['JavaScript','Frontend development','Backend development','Web development','Object-oriented programming','Functional programming','Concurrent programming','Data structures and algorithms','Python']},
+ {t:'Mobile development',l:['Android development','Mobile app development','Mobile project work']},
+ {t:'Security',hot:1,l:['Cyber security','Information security technologies','Web application security testing','Secure use of AI coding tools']},
+ {t:'Infrastructure and operations',l:['Linux administration','Windows administration','Servers and containers','Data networks','Scripting and automation','Information systems architecture']},
+ {t:'Quality and tools',l:['Software testing','Software design','Project management and quality assurance','Git and GitLab']},
+ {t:'Data, AI and research',l:['Data analytics','Artificial intelligence','Systematic literature review','Interviews and thematic analysis','Graphics programming']}
+];
+document.getElementById('sgrid').innerHTML=skills.map(s=>`<div class="sk${s.hot?' hot':''}"><h3>${esc(s.t)}</h3><ul class="tags">${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const risks=['Vulnerable generated code','Software supply-chain failures, including package hallucination','Poisoning of training data and retrieved examples','Prompt injection and attacks on AI tools','Leakage of secrets and data','Human factors'];
+document.getElementById('risks').innerHTML=risks.map((r,i)=>`<li><b>${i+1}</b><span>${esc(r)}</span></li>`).join('');
+
+const C=[
+ ['Development','Basics of Programming',5,5],['Development','Frontend Programming',5,5],['Development','Basics of Web Development',4,5],['Development','JavaScript Programming',3,5],['Development','Databases',4,4],['Development','Project Management and Quality Assurance',5,4],['Development','Data Structures and Algorithms',3,'P'],['Development','Data Analytics and Artificial Intelligence',4,5],['Development','Backend Programming',5,5],
+ ['Development','Software Testing',4,4],['Development','Software Design',4,5],['Development','Object-oriented Programming',5,5],['Development','Mathematical Basics of Graphics Programming',2,'P'],
+ ['Mobile','Android Application Development',5,5],['Mobile','Mobile Application Development',5,5],['Mobile','Mobile Project',5,5],
+ ['Development','Functional Programming',5,5],['Development','Graphics Programming',5,5],['Development','Concurrent Programming',5,5],['Development','Data Structures and Algorithms with Python',5,'P'],
+ ['Security','Cyber Security',5,5],['Security','Information Security Technologies',5,5],['Security','Web Application Security Testing',5,5],
+ ['Operations','Data Networks',5,'P'],['Operations','Linux Basics',4,5],['Operations','Servers and Containers',5,5],['Operations','Digital Technology',2,3],['Operations','Information Systems and Architecture',3,5],['Operations','Windows Basics',4,5],['Operations','Scripting and Automatization',3,5],['Operations','Git Version Control and GitLab',2,'P'],
+ ['Maths & physics','Math1 Equations',3,4],['Maths & physics','Math2 Functions',3,5],['Maths & physics','Math3 Derivative and Integral',3,4],['Maths & physics','Math4 Discrete Mathematics',3,4],['Maths & physics','Phys1 Force and Motion',3,5],['Maths & physics','Phys2 Energy',3,5],['Maths & physics','Phys3 Electromagnetism and Applications',3,5],['Maths & physics','Physics 4 Laboratory Work',2,5],
+ ['Thesis & R&D','Research and Development',5,5],['Thesis & R&D',"Bachelor's Thesis, Planning",3,4],["Thesis & R&D","Bachelor's Thesis, Thesis Writing",2,'P'],["Thesis & R&D","Bachelor's Thesis, Implementation",6,4],["Thesis & R&D","Bachelor's Thesis, Reporting and Assessment",4,4],
+ ['Working life','Practical Training (IT Support Executive, Bahar Media)',30,'P'],['Working life','Working Life Project',5,'P'],['Working life','Entrepreneurship',3,'P'],['Working life','InnoFlash',2,'P'],['Working life','Basics of Sustainable Development',1,'P'],['Working life','Career Planning and Working Life Skills',2,'P'],
+ ['Languages & skills','English at Work',5,4],['Languages & skills','Finnish 1',4,4],['Languages & skills','Finnish 2 for Technology',5,5],['Languages & skills','Introduction to Finnish Language and Culture',3,'P'],['Languages & skills','Integration into the Finnish Society',2,'P'],['Languages & skills','Me as a Student in Higher Education',2,'P'],['Languages & skills','Information Seeking and Reporting',1,'P'],['Languages & skills','ICT Skills',3,'P'],
+ ['Maths & physics','Preparatory Mathematics',3,'P'],['Maths & physics','Math1 Support',1,'P'],['Maths & physics','Math2 Functions Support',1,'P']
+];
+const areas=['All',...new Set(C.map(c=>c[0]))];
+let cur='All';
+const fEl=document.getElementById('filters'),rEl=document.getElementById('rows'),sEl=document.getElementById('sum');
+function draw(){
+ fEl.innerHTML=areas.map(a=>`<button type="button" data-a="${esc(a)}" aria-pressed="${a===cur}">${esc(a)}</button>`).join('');
+ const list=C.filter(c=>cur==='All'||c[0]===cur);
+ rEl.innerHTML=list.map(c=>`<tr><td>${esc(c[1])}</td><td>${esc(c[0])}</td><td class="c">${c[2]}</td><td class="g"><span class="gr ${c[3]===5?'g5':c[3]===4?'g4':''}">${c[3]}</span></td></tr>`).join('');
+ const cr=list.reduce((s,c)=>s+c[2],0),gr=list.filter(c=>typeof c[3]==='number');
+ const avg=gr.length?(gr.reduce((s,c)=>s+c[3],0)/gr.length).toFixed(2):'–';
+ sEl.textContent=`${list.length} courses · ${cr} credits · average of graded courses ${avg}`;
+}
+fEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.a;draw();fEl.querySelector(`[data-a="${CSS.escape(cur)}"]`)?.focus()});
+draw();
+addEventListener('claude:export',e=>e.detail.setRows('#rows',C.map(c=>({Course:c[1],Area:c[0],Credits:c[2],Grade:c[3]}))));
+
+const contact=[
+ {k:'Email',v:'pawankunwar503@gmail.com',h:'mailto:pawankunwar503@gmail.com'},
+ {k:'LinkedIn',v:'linkedin.com/in/pawan-kunwar-8abb98382',h:'https://www.linkedin.com/in/pawan-kunwar-8abb98382'},
+ {k:'GitHub',v:'Add your profile link'},
+ {k:'Location',v:'Helsinki, Finland'}
+];
+document.getElementById('clist').innerHTML=contact.map(c=>c.h?`<a href="${esc(c.h)}"><span>${esc(c.k)}</span><b>${esc(c.v)}</b></a>`:`<div><span>${esc(c.k)}</span><b>${esc(c.v)}</b></div>`).join('');
+}
+</script>
 </body>
 </html>
