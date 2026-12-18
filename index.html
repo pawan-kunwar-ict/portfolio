@@ -4,242 +4,238 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pawan Kunwar portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a software engineering graduate. It shows a profile, skills grouped by area, education with the degree certificate, the bachelor's thesis on AI and software security, a filterable list of completed courses with grades, and contact details. Steel-grey and black layout with a red accent and an animated circuit-board pattern behind the header, like a résumé or CV site.">
+<meta name="description" content="Pawan Kunwar – software developer in Helsinki. Bachelor of Engineering in ICT (Jamk, 2026). Secure web, backend and mobile development.">
+<meta property="og:title" content="Pawan Kunwar – Software Developer">
+<meta property="og:description" content="Bachelor of Engineering in ICT (Jamk, 2026). Secure web, backend and mobile development. Portfolio, thesis and courses.">
+<meta property="og:image" content="https://pawan-kunwar-ict.github.io/portfolio/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272c);--ink:light-dark(#0d0f11,#eef1f3);--mute:light-dark(#4a535c,#a6b0b9);--line:light-dark(#b9c2ca,#353c43);--red:#e8251a;--dark:light-dark(#0d0f11,#0b0d0f);--on-dark:#f2f4f6}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--red:#e30613;--ink:#0a0a0a;--paper:#ffffff;--mute:#5c5c5c;--line:#e2e2e2}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.08;margin:0}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
-a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}html{scroll-padding-top:64px;scroll-behavior:smooth}.scroll{overflow-x:auto}
-.lead{color:var(--mute);max-width:66ch}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.05}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.lab{font:500 12px/1 "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--red);margin:0 0 22px}
+.lab::before{content:"— "}
+.dash{display:inline-block;width:.9em;height:.09em;background:var(--red);vertical-align:.12em;margin-left:.25em}
+.red{color:var(--red)}
+section{padding:110px 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:64px;scroll-behavior:smooth}.scroll{overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:700px){section{padding:72px 0}body{font-size:16px}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:var(--dark);color:var(--on-dark)}
-nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
-nav b{font-family:"Inter Tight";font-size:18px;white-space:nowrap}
-nav .links{display:flex;gap:18px;margin-left:auto;font-size:15px;overflow-x:auto}
-nav .links a{text-decoration:none;opacity:.8;white-space:nowrap;padding:14px 0}nav .links a:hover{opacity:1;color:#fff}
-@media(max-width:700px){nav b{display:none}nav .links{margin:0}}
+nav{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff;border-bottom:1px solid #222}
+nav .wrap{display:flex;align-items:center;gap:24px;height:62px}
+.mark{font:600 17px "Inter Tight",sans-serif;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
+.mark i{display:inline-block;width:22px;height:2px;background:var(--red);vertical-align:5px;margin:0 3px}
+nav .links{display:flex;gap:26px;margin-left:auto;overflow-x:auto}
+nav .links a{font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;white-space:nowrap;padding:22px 0;opacity:.85}
+nav .links a:hover{opacity:1;color:var(--red)}
+@media(max-width:760px){.mark{display:none}nav .links{margin:0;gap:20px}}
 </style>
-<nav><div class="wrap"><b>Pawan Kunwar</b><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#thesis">Thesis</a><a href="#courses">Courses</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><a class="mark" href="#top">PAWAN<i></i>KUNWAR</a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#thesis">Thesis</a><a href="#education">Education</a><a href="#courses">Courses</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
-.hero{background:var(--panel);padding:56px 0 64px;position:relative;overflow:hidden;isolation:isolate}
-.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;-webkit-mask-image:linear-gradient(100deg,transparent 22%,#000 62%);mask-image:linear-gradient(100deg,transparent 22%,#000 62%)}
-.hero svg.bg path{fill:none;stroke:light-dark(#9aa5af,#3c454d);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.hero svg.bg circle{fill:var(--panel);stroke:light-dark(#9aa5af,#3c454d);stroke-width:2}
-.hero svg.bg circle.on{fill:var(--red);stroke:none;animation:pulse 2.6s ease-in-out infinite}
-.hero svg.bg path.on{stroke:var(--red);stroke-dasharray:6 240;animation:run 4s linear infinite}
-@keyframes pulse{50%{opacity:.25}}@keyframes run{to{stroke-dashoffset:-246}}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:stretch}
-.hero h1{font-size:clamp(40px,6.5vw,72px);letter-spacing:-.02em}
-.me{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.me img{width:clamp(104px,12vw,140px);height:clamp(104px,12vw,140px);border-radius:50%;object-fit:cover;border:4px solid var(--bg);box-shadow:0 0 0 3px var(--red),0 10px 24px rgba(0,0,0,.2);flex:none}
-.hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:500;margin:14px 0 18px}
-.hero p{max-width:58ch;margin:0 0 26px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
-.btn.main{background:var(--red);border-color:var(--red);color:#fff}
-.readout{background:var(--dark);color:var(--on-dark);border-radius:10px;padding:28px;display:grid;gap:18px;align-content:center}
-.readout .big{font-family:"Inter Tight";font-size:clamp(64px,9vw,104px);line-height:.95}
-.readout .big small{font-size:.35em;opacity:.6}
-.readout .lab{font-size:14px;opacity:.75}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid #2e353b;padding-top:18px}
-.strip div{font-family:"Inter Tight";font-size:28px}.strip span{display:block;font-family:Inter;font-size:13px;opacity:.7}
-.bar{height:8px;background:#2e353b;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;width:94.4%;background:var(--red)}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero{background:var(--ink);color:#fff;padding:120px 0 90px;border:0}
+.hero h1{font-size:clamp(46px,8.2vw,112px);font-weight:600;max-width:12ch}
+.hero .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:110px;align-items:end}
+.hero .row p{font-size:clamp(18px,1.8vw,22px);line-height:1.45;margin:0;max-width:34ch;justify-self:end}
+.hero .who{display:flex;align-items:center;gap:16px;font:500 12px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#bdbdbd}
+.hero .who img{width:64px;height:64px;border-radius:50%;object-fit:cover;filter:grayscale(1)}
+@media(max-width:760px){.hero{padding:80px 0 64px}.hero .row{grid-template-columns:minmax(0,1fr);margin-top:56px}.hero .row p{justify-self:start}}
 </style>
-<header class="hero"><svg class="bg" id="bg" aria-hidden="true"></svg><div class="wrap">
-  <div>
-    <div class="me"><img src="photo.jpg" alt="Portrait of Pawan Kunwar" width="400" height="400"><h1>Pawan Kunwar</h1></div>
-    <div class="role">Bachelor of Engineering, Information and Communication Technology</div>
-    <p>Software developer with a focus on secure applications. I build web, backend and mobile software, test it for security weaknesses, and research how AI coding tools change the risks developers face.</p>
-    <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#thesis">Read my thesis</a><a class="btn" href="#education">See my degree</a></div>
-  </div>
-  <div class="readout" aria-label="Study results">
-    <div><div class="lab">Weighted grade average, scale 1–5</div><div class="big">4.72<small> / 5</small></div></div>
-    <div class="bar"><i></i></div>
-    <div class="strip"><div>247<span>credits (ECTS)</span></div><div>4<span>thesis grade</span></div><div>2026<span>graduated, Jamk</span></div></div>
+<header class="hero" id="top"><div class="wrap">
+  <h1>Software developer for secure digital products<span class="dash"></span></h1>
+  <div class="row">
+    <div class="who"><img src="photo.jpg" alt="Portrait of Pawan Kunwar" width="400" height="400"><span>Pawan Kunwar<br>Helsinki, Finland</span></div>
+    <p>I build web, backend and mobile software and test it for security weaknesses. <span class="red">Secure by design.</span></p>
   </div>
 </div></header>
 
 <style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
-.facts{display:grid;gap:0;border-top:2px solid var(--ink)}
-.facts div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.facts span{color:var(--mute);font-size:15px}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.figs{background:var(--ink);color:#fff;border-top:1px solid #222;padding:56px 0}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.figs b{display:block;font:600 clamp(40px,5vw,64px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
+.figs span{display:block;margin-top:10px;font:500 11px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#9a9a9a}
+.figs b small{font-size:.4em;color:#9a9a9a}
+@media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}}
+</style>
+<div class="figs"><div class="wrap">
+  <div><b>4.72<small> /5</small></b><span>Weighted grade average</span></div>
+  <div><b>247</b><span>ECTS credits completed</span></div>
+  <div><b>4<small> /5</small></b><span>Bachelor's thesis grade</span></div>
+  <div><b>3 <small>yrs</small></b><span>IT support experience</span></div>
+</div></div>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
+.about .big{font:500 clamp(24px,2.8vw,36px)/1.3 "Inter Tight",sans-serif;letter-spacing:-.015em;margin:0 0 40px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.facts div{padding:16px 0;border-top:1px solid var(--line)}
+.facts span{display:block;font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
+@media(max-width:760px){.about .wrap,.facts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="about" class="about"><div class="wrap">
+  <p class="lab">About</p>
   <div>
-    <h2>About me</h2>
-    <p>I studied Information and Communication Technology at Jamk University of Applied Sciences in Jyväskylä, Finland, in an English-taught programme, and graduated in December 2026 with a weighted average of 4.72 out of 5.</p>
-    <p>My studies combined software development, IT operations and cyber security. I specialised in mobile application development and advanced programming, and finished with a bachelor's thesis on the security risks of AI-assisted software development.</p>
-    <p>Before my studies I worked for three years as an IT Support Executive at Bahar Media in Kathmandu, maintaining IT infrastructure, supporting users and helping with a server migration and cybersecurity improvements. That work was recognised as my 30-credit practical training. I enjoy turning ideas into working, well-tested software and learning new technologies quickly.</p>
-  </div>
-  <div class="facts">
-    <div><span>Degree</span>Bachelor of Engineering (Insinööri AMK)</div>
-    <div><span>Programme</span>Information and Communication Technology</div>
-    <div><span>University</span>Jamk University of Applied Sciences</div>
-    <div><span>Studies</span>Aug 2024 – Dec 2026</div>
-    <div><span>Specialisation</span>Mobile development, advanced programming, security</div>
-    <div><span>Experience</span>IT Support Executive, Bahar Media Pvt. Ltd., Kathmandu (2021–2024)</div>
-    <div><span>Languages</span>Nepali (native), English (C1), Finnish (B2)</div>
-    <div><span>Based in</span>Helsinki, Finland</div>
+    <p class="big">I studied Information and Communication Technology at Jamk University of Applied Sciences and graduated in December 2026. I combine software development, IT infrastructure and cyber security, and <span class="red">I care about building things that are safe to use.</span></p>
+    <div class="facts">
+      <div><span>Degree</span>Bachelor of Engineering (Insinööri AMK)</div>
+      <div><span>Programme</span>Information and Communication Technology, taught in English</div>
+      <div><span>Specialisation</span>Mobile development, advanced programming, security</div>
+      <div><span>Languages</span>Nepali (native), English (C1), Finnish (B2)</div>
+      <div><span>Based in</span>Helsinki, Finland</div>
+      <div><span>Looking for</span>Software development and IT security roles</div>
+    </div>
   </div>
 </div></section>
 
 <style>
-.skills{background:var(--panel)}
-.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.sk{background:var(--bg);border-radius:10px;padding:22px}
-.sk h3{font-size:20px;margin-bottom:12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.tags li{font-size:14px;padding:5px 11px;border-radius:999px;border:1px solid var(--line)}
-.sk.hot{background:var(--dark);color:var(--on-dark)}.sk.hot li{border-color:#3a4249}
+.area{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;padding:56px 0;border-top:1px solid var(--line)}
+.area:first-of-type{border-top:0;padding-top:0}
+.area h2{font-size:clamp(38px,5.6vw,76px)}
+.area p{margin:0 0 20px;color:#2b2b2b}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.04em;padding:8px 10px;border:1px solid var(--ink)}
+@media(max-width:760px){.area{grid-template-columns:minmax(0,1fr);gap:20px;padding:40px 0}}
 </style>
-<section id="skills" class="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <div class="sgrid" id="sgrid"></div>
+<section id="skills"><div class="wrap">
+  <p class="lab">Skills</p>
+  <div id="areas"></div>
 </div></section>
 
 <style>
-.edu .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
-.cert{margin:0;background:#fff;border-radius:10px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.18);border:1px solid var(--line)}
-.cert img{display:block;width:100%;height:auto}
-.cert figcaption{color:#4a535c;font-size:13px;margin-top:10px}
-.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
-.big3 div{border-top:3px solid var(--red);padding-top:10px;font-family:"Inter Tight";font-size:34px;line-height:1}
-.big3 span{display:block;font-family:Inter;font-size:14px;color:var(--mute);margin-top:6px}
-@media(max-width:820px){.edu .wrap{grid-template-columns:minmax(0,1fr)}}
+.exp{background:var(--ink);color:#fff;border:0}
+.exp .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
+.exp h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:10px}
+.exp .meta{font:500 12px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#9a9a9a;margin-bottom:34px}
+.exp ul{margin:0;padding:0;list-style:none;display:grid;gap:0}
+.exp li{padding:14px 0;border-top:1px solid #2a2a2a}
+.exp li::before{content:"";display:inline-block;width:14px;height:2px;background:var(--red);vertical-align:5px;margin-right:14px}
+@media(max-width:760px){.exp .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="education" class="edu"><div class="wrap">
+<section id="experience" class="exp"><div class="wrap">
+  <p class="lab">Experience</p>
   <div>
-    <h2>Education</h2>
-    <h3 style="font-size:24px">Bachelor of Engineering, Information and Communication Technology</h3>
-    <p class="lead">Jamk University of Applied Sciences, Jyväskylä · August 2024 – December 2026 · taught in English</p>
-    <div class="big3"><div>247<span>credits completed (240 required)</span></div><div>4.72<span>weighted average of 5</span></div><div>B–A<span>typical ECTS grades</span></div></div>
-    <p>The degree is a first-cycle higher education degree on level 6 of the European Qualifications Framework. Studies covered software development, IT operations and infrastructure, cyber security, mathematics and physics, project work with companies, and a 30-credit practical training period.</p>
-    <p class="lead" style="font-size:15px">The certificate is electronically signed. The original signed PDF is available on request and can be verified at jamk.fi/verification.</p>
+    <h2>IT Support Executive</h2>
+    <div class="meta">Bahar Media Pvt. Ltd. · Kathmandu, Nepal · Mar 2021 – Apr 2024</div>
+    <ul>
+      <li>Managed and maintained the company's IT infrastructure</li>
+      <li>Troubleshot hardware and software issues and supported staff</li>
+      <li>Helped ensure network security and system performance</li>
+      <li>Assisted in data migration to a new server</li>
+      <li>Supported the implementation of cybersecurity improvements</li>
+      <li>Recognised as the 30-credit practical training of my degree</li>
+    </ul>
   </div>
-  <figure class="cert"><img src="cert.jpg" alt="Degree certificate from Jamk University of Applied Sciences: Pawan Kunwar has completed the Bachelor's Degree Programme in Information and Communications Technology and is entitled to use the title Bachelor of Engineering. Jyväskylä 16.12.2026." width="910" height="1042"><figcaption>Degree certificate, 16 December 2026. Personal identity code removed.</figcaption></figure>
 </div></section>
 
 <style>
-.thesis{background:var(--dark);color:var(--on-dark)}
-.thesis .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px}
-.thesis h3{font-size:clamp(24px,3vw,32px);margin:0 0 16px}
-.thesis p{opacity:.88}
-.thesis .lab{color:var(--red);font-weight:600;font-size:15px;margin-bottom:10px}
-.risks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.risks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:12px 14px;background:#1b1f23;border-radius:8px}
-.risks li b{color:var(--red);font-family:"Inter Tight"}
-.thesis .btn{border-color:#f2f4f6;color:#f2f4f6;margin-top:8px}
-@media(max-width:820px){.thesis .wrap{grid-template-columns:minmax(0,1fr)}}
+.thesis .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
+.thesis h2{font-size:clamp(32px,4.4vw,58px);margin-bottom:28px}
+.thesis .meta{font:500 12px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:28px}
+.risks{counter-reset:r;list-style:none;margin:36px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.risks li{counter-increment:r;padding:16px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:40px minmax(0,1fr)}
+.risks li::before{content:counter(r,decimal-leading-zero);font:500 12px "JetBrains Mono",monospace;color:var(--red);padding-top:4px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--red);color:#fff;text-decoration:none;font-weight:500}
+.btn:hover{background:#b8050f}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+@media(max-width:760px){.thesis .wrap,.risks{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="thesis" class="thesis"><div class="wrap">
+  <p class="lab">Bachelor's thesis</p>
   <div>
-    <div class="lab">Bachelor's thesis · grade 4 of 5 · December 2026</div>
-    <h3>Security Risks of AI-Assisted Software Development: A Systematic Literature Review and Developer Perspectives</h3>
-    <p>AI coding assistants are now part of everyday development, but the code they produce often contains security weaknesses, and the tools bring new risks of their own. Together with Mahendra Pahadi, I studied which risks research has found and how working developers actually deal with them.</p>
-    <p>We screened 678 records from IEEE Xplore, the ACM Digital Library and ScienceDirect and analysed 20 high-quality studies, then interviewed eight developers who use AI coding tools and analysed the interviews thematically. We found a clear gap: research documents a wide range of risks, while developers mostly meet classic vulnerabilities and rely on ordinary code review and testing.</p>
-    <p>The thesis recommends a layered approach: security-aware prompting, automated checks, dependency verification, human review, clearer organisational policies and targeted training.</p>
+    <h2>Security risks of AI-assisted software development</h2>
+    <div class="meta">Grade 4 / 5 · December 2026 · with Mahendra Pahadi</div>
+    <p>AI coding assistants are now part of everyday development, but the code they produce often contains security weaknesses, and the tools bring new risks of their own. We combined a systematic literature review of 20 high-quality studies, screened from 678 records in IEEE Xplore, the ACM Digital Library and ScienceDirect, with interviews of eight developers who use AI coding tools.</p>
+    <p>The result: a clear gap between the wide range of risks research documents and the narrower set developers actually deal with. <span class="red">Secure use of AI coding tools needs layers</span>: security-aware prompting, automated checks, dependency verification, human review, clear policies and training.</p>
+    <ol class="risks" id="risks"></ol>
     <a class="btn" href="https://urn.fi/URN:NBN:fi:amk-2026121040842">Read the thesis in Theseus</a>
   </div>
-  <div>
-    <div class="lab">Six risk categories identified</div>
-    <ol class="risks" id="risks"></ol>
-  </div>
 </div></section>
 
 <style>
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
-.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.edu{background:#f4f4f4}
+.edu .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.edu h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:18px}
+.edu p{color:#2b2b2b}
+.cert{margin:0;background:#fff;padding:18px;border:1px solid var(--line)}
+.cert img{display:block;width:100%;height:auto}
+.cert figcaption{font:500 11px/1.5 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin-top:12px}
+@media(max-width:900px){.edu .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education" class="edu"><div class="wrap">
+  <p class="lab">Education</p>
+  <div>
+    <h2>Bachelor of Engineering, ICT</h2>
+    <p>Jamk University of Applied Sciences, Jyväskylä. August 2024 – December 2026, taught in English. 247 credits completed (240 required), weighted average 4.72 / 5.</p>
+    <p>A first-cycle degree on level 6 of the European Qualifications Framework, covering software development, IT operations, cyber security, mathematics and physics, company projects and a 30-credit practical training period.</p>
+    <p style="color:var(--mute);font-size:15px">The original electronically signed certificate is available on request and can be verified at jamk.fi/verification.</p>
+  </div>
+  <figure class="cert"><img src="cert.jpg" alt="Degree certificate from Jamk University of Applied Sciences: Pawan Kunwar has completed the Bachelor's Degree Programme in Information and Communications Technology and is entitled to use the title Bachelor of Engineering. Jyväskylä 16.12.2026." width="910" height="1042"><figcaption>Degree certificate, 16 Dec 2026 · personal identity code removed</figcaption></figure>
+</div></section>
+
+<style>
+.courses h2{font-size:clamp(38px,5.6vw,76px);margin-bottom:28px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.filters button{font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.05em;min-height:44px;padding:0 14px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
 .filters button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 table{width:100%;border-collapse:collapse;font-size:15px}
-th{text-align:left;font-weight:600;color:var(--mute);border-bottom:2px solid var(--ink);padding:10px 8px}
-td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-td.g,th.g,td.c,th.c{text-align:right;white-space:nowrap}
-.gr{display:inline-block;min-width:30px;text-align:center;border-radius:4px;padding:1px 6px;font-weight:600}
-.gr.g5{background:var(--red);color:#fff}.gr.g4{background:var(--ink);color:var(--bg)}
-.note{font-size:14px;color:var(--mute);margin-top:14px}
-@media(max-width:600px){table{font-size:14px}td.g,td.c{text-align:start}}
+th{text-align:left;font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);border-bottom:2px solid var(--ink);padding:12px 8px}
+td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+.g5{color:var(--red);font-weight:600}
+.note{font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin-top:16px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;color:var(--mute);padding-top:3px}}
 </style>
-<section id="courses"><div class="wrap">
-  <h2>Courses</h2>
-  <p class="lead">Everything I completed for the degree, grouped by area. Grades are on the Finnish 1–5 scale (5 = excellent); P means pass.</p>
+<section id="courses" class="courses"><div class="wrap">
+  <p class="lab">Courses</p>
+  <h2>Everything I studied<span class="dash"></span></h2>
   <div class="filters" id="filters" role="group" aria-label="Filter courses by area"></div>
-  <div class="scroll"><table class="stack"><thead><tr><th>Course</th><th>Area</th><th class="c">Credits</th><th class="g">Grade</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Course</th><th>Area</th><th class="n">Credits</th><th class="n">Grade</th></tr></thead><tbody id="rows"></tbody></table></div>
   <p class="note" id="sum"></p>
+  <button type="button" class="btn ghost" id="more" style="margin-top:20px;cursor:pointer;font:inherit">Show all courses</button>
 </div></section>
 
 <style>
-.contact{background:var(--panel)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-.clist{display:grid;gap:12px}
-.clist a,.clist div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--bg);border-radius:8px;padding:16px 18px;text-decoration:none}
-.clist span{color:var(--mute)}
-@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--dark);color:var(--on-dark);padding:22px 0;font-size:14px}
+.contact{background:var(--ink);color:#fff;border:0;padding:120px 0 40px}
+.contact h2{font-size:clamp(48px,9vw,128px);margin-bottom:56px}
+.clist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;border-top:1px solid #2a2a2a}
+.clist a,.clist div{display:block;padding:22px 0;border-bottom:1px solid #2a2a2a;text-decoration:none;overflow-wrap:anywhere}
+.clist span{display:block;font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#9a9a9a;margin-bottom:8px}
+.clist a:hover b{color:var(--red)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:90px;font:500 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#8a8a8a}
+@media(max-width:760px){.clist{grid-template-columns:minmax(0,1fr)}.contact{padding:80px 0 32px}}
 </style>
 <section id="contact" class="contact"><div class="wrap">
-  <div>
-    <h2>Let's work together</h2>
-    <p class="lead">I'm looking for software development and IT security roles in Finland. Get in touch for a CV, the signed degree certificate or references.</p>
-  </div>
+  <p class="lab">Contact</p>
+  <h2>Let's work together<span class="dash"></span></h2>
   <div class="clist" id="clist"></div>
+  <div class="foot"><span>Pawan Kunwar · Bachelor of Engineering (ICT)</span><span>Helsinki, Finland</span></div>
 </div></section>
-<footer><div class="wrap">Pawan Kunwar · Bachelor of Engineering (ICT) · Helsinki, Finland</div></footer>
 
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const bg=document.getElementById('bg');
-function circuit(){
- const W=bg.clientWidth,H=bg.clientHeight,S=28;if(!W||!H)return;
- let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
- const cols=Math.ceil(W/S),rows=Math.ceil(H/S),used=new Set();let out='',dots='',n=0;
- for(let k=0;k<Math.round(cols*rows/14);k++){
-  let x=Math.floor(rnd()*cols),y=Math.floor(rnd()*rows);if(used.has(x+','+y))continue;
-  const pts=[[x,y]];used.add(x+','+y);let dx=rnd()<.5?1:-1,dy=0;
-  for(let s=0;s<4+rnd()*10;s++){
-   if(rnd()<.3){if(dy){dx=rnd()<.5?1:-1;dy=0}else{dy=rnd()<.5?1:-1;dx=rnd()<.5?dx:0}}
-   const nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>cols||ny>rows||used.has(nx+','+ny))break;
-   x=nx;y=ny;used.add(x+','+y);pts.push([x,y]);
-  }
-  if(pts.length<3)continue;
-  const d='M'+pts.map(p=>p[0]*S+','+p[1]*S).join('L'),hot=rnd()<.18;n++;
-  out+=`<path d="${d}"/>`+(hot?`<path class="on" d="${d}" style="animation-delay:-${(rnd()*4).toFixed(1)}s"/>`:'');
-  const [ax,ay]=pts[0],[bx,by]=pts[pts.length-1];
-  dots+=`<circle cx="${ax*S}" cy="${ay*S}" r="4"/><circle${hot?' class="on"':''} cx="${bx*S}" cy="${by*S}" r="${hot?5:4}"/>`;
- }
- bg.setAttribute('viewBox',`0 0 ${W} ${H}`);bg.innerHTML=out+dots;
-}
-let bw=0;const bgro=new ResizeObserver(()=>{if(bg.clientWidth!==bw){bw=bg.clientWidth;circuit()}});bgro.observe(bg);
-
-const skills=[
- {t:'Software development',hot:1,l:['JavaScript','Frontend development','Backend development','Web development','Object-oriented programming','Functional programming','Concurrent programming','Data structures and algorithms','Python']},
- {t:'Mobile development',l:['Android development','Mobile app development','Mobile project work']},
- {t:'Security',hot:1,l:['Cyber security','Information security technologies','Web application security testing','Secure use of AI coding tools']},
- {t:'Infrastructure and operations',l:['Linux administration','Windows administration','Servers and containers','Data networks','Scripting and automation','Information systems architecture']},
- {t:'Quality and tools',l:['Software testing','Software design','Project management and quality assurance','Git and GitLab']},
- {t:'Data, AI and research',l:['Data analytics','Artificial intelligence','Systematic literature review','Interviews and thematic analysis','Graphics programming']}
+const areas=[
+ {t:'Software development',d:'Web, backend and frontend development, from the first sketch to tested code. Strong grades in programming, software design and object-oriented, functional and concurrent programming.',l:['JavaScript','Python','Node.js','React','Backend','Frontend','OOP','Functional programming','Concurrent programming','Data structures & algorithms']},
+ {t:'Mobile',d:'Specialisation in mobile application development, including Android development and a full mobile project.',l:['Android','Mobile app development','Mobile project']},
+ {t:'Security',d:'Cyber security, information security technologies and web application security testing, plus a thesis on the security risks of AI coding tools.',l:['Cyber security','Information security','Web app security testing','Secure AI-assisted development']},
+ {t:'Infrastructure',d:'Three years of hands-on IT support, and studies in Linux and Windows administration, servers and containers, data networks and automation.',l:['Linux','Windows','Docker','Servers & containers','Data networks','Scripting & automation']},
+ {t:'Quality & research',d:'Software testing, project management and quality assurance, data analytics and AI, and research methods from a systematic literature review and developer interviews.',l:['Software testing','Git & GitLab','Project management','Data analytics','AI','Research']}
 ];
-document.getElementById('sgrid').innerHTML=skills.map(s=>`<div class="sk${s.hot?' hot':''}"><h3>${esc(s.t)}</h3><ul class="tags">${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('areas').innerHTML=areas.map(a=>`<div class="area"><h2>${esc(a.t)}</h2><div><p>${esc(a.d)}</p><ul class="tags">${a.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
 
-const risks=['Vulnerable generated code','Software supply-chain failures, including package hallucination','Poisoning of training data and retrieved examples','Prompt injection and attacks on AI tools','Leakage of secrets and data','Human factors'];
-document.getElementById('risks').innerHTML=risks.map((r,i)=>`<li><b>${i+1}</b><span>${esc(r)}</span></li>`).join('');
+const risks=['Vulnerable generated code','Supply-chain failures, including package hallucination','Poisoning of training data and retrieved examples','Prompt injection and attacks on AI tools','Leakage of secrets and data','Human factors'];
+document.getElementById('risks').innerHTML=risks.map(r=>`<li><span>${esc(r)}</span></li>`).join('');
 
 const C=[
  ['Development','Basics of Programming',5,5],['Development','Frontend Programming',5,5],['Development','Basics of Web Development',4,5],['Development','JavaScript Programming',3,5],['Development','Databases',4,4],['Development','Project Management and Quality Assurance',5,4],['Development','Data Structures and Algorithms',3,'P'],['Development','Data Analytics and Artificial Intelligence',4,5],['Development','Backend Programming',5,5],
@@ -254,28 +250,28 @@ const C=[
  ['Languages & skills','English at Work',5,4],['Languages & skills','Finnish 1',4,4],['Languages & skills','Finnish 2 for Technology',5,5],['Languages & skills','Introduction to Finnish Language and Culture',3,'P'],['Languages & skills','Integration into the Finnish Society',2,'P'],['Languages & skills','Me as a Student in Higher Education',2,'P'],['Languages & skills','Information Seeking and Reporting',1,'P'],['Languages & skills','ICT Skills',3,'P'],
  ['Maths & physics','Preparatory Mathematics',3,'P'],['Maths & physics','Math1 Support',1,'P'],['Maths & physics','Math2 Functions Support',1,'P']
 ];
-const areas=['All',...new Set(C.map(c=>c[0]))];
-let cur='All';
+const all=['All',...new Set(C.map(c=>c[0]))];
+let cur='All',open=false;const mEl=document.getElementById('more');
 const fEl=document.getElementById('filters'),rEl=document.getElementById('rows'),sEl=document.getElementById('sum');
 function draw(){
- fEl.innerHTML=areas.map(a=>`<button type="button" data-a="${esc(a)}" aria-pressed="${a===cur}">${esc(a)}</button>`).join('');
+ fEl.innerHTML=all.map(a=>`<button type="button" data-a="${esc(a)}" aria-pressed="${a===cur}">${esc(a)}</button>`).join('');
  const list=C.filter(c=>cur==='All'||c[0]===cur);
- rEl.innerHTML=list.map(c=>`<tr><td>${esc(c[1])}</td><td>${esc(c[0])}</td><td class="c">${c[2]}</td><td class="g"><span class="gr ${c[3]===5?'g5':c[3]===4?'g4':''}">${c[3]}</span></td></tr>`).join('');
+ const shown=open?list:list.slice(0,10);mEl.hidden=list.length<=10;mEl.textContent=open?'Show fewer':`Show all ${list.length} courses`;
+ rEl.innerHTML=shown.map(c=>`<tr><td>${esc(c[1])}</td><td>${esc(c[0])}</td><td class="n">${c[2]}</td><td class="n${c[3]===5?' g5':''}">${c[3]}</td></tr>`).join('');
  const cr=list.reduce((s,c)=>s+c[2],0),gr=list.filter(c=>typeof c[3]==='number');
  const avg=gr.length?(gr.reduce((s,c)=>s+c[3],0)/gr.length).toFixed(2):'–';
- sEl.textContent=`${list.length} courses · ${cr} credits · average of graded courses ${avg}`;
+ sEl.textContent=`${list.length} courses · ${cr} credits · average of graded courses ${avg} · grades 1–5, P = pass`;
 }
 fEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.a;draw();fEl.querySelector(`[data-a="${CSS.escape(cur)}"]`)?.focus()});
+mEl.addEventListener('click',()=>{open=!open;draw()});
 draw();
-addEventListener('claude:export',e=>e.detail.setRows('#rows',C.map(c=>({Course:c[1],Area:c[0],Credits:c[2],Grade:c[3]}))));
 
 const contact=[
  {k:'Email',v:'pawankunwar503@gmail.com',h:'mailto:pawankunwar503@gmail.com'},
  {k:'LinkedIn',v:'linkedin.com/in/pawan-kunwar-8abb98382',h:'https://www.linkedin.com/in/pawan-kunwar-8abb98382'},
- {k:'GitHub',v:'Add your profile link'},
- {k:'Location',v:'Helsinki, Finland'}
+ {k:'GitHub',v:'github.com/pawan-kunwar-ict',h:'https://github.com/pawan-kunwar-ict'}
 ];
-document.getElementById('clist').innerHTML=contact.map(c=>c.h?`<a href="${esc(c.h)}"><span>${esc(c.k)}</span><b>${esc(c.v)}</b></a>`:`<div><span>${esc(c.k)}</span><b>${esc(c.v)}</b></div>`).join('');
+document.getElementById('clist').innerHTML=contact.map(c=>`<a href="${esc(c.h)}"><span>${esc(c.k)}</span><b>${esc(c.v)}</b></a>`).join('');
 }
 </script>
 </body>
